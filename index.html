@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="ESTUDIO MOAC - Arquitectura, Construcción y Remodelación en Puebla y zona metropolitana. Diseñamos y construimos espacios a tu medida.">
+    <title>ESTUDIO MOAC | Arquitectura, Construcción y Remodelación</title>
+
+    <!-- Tipografías Google Fonts: Syne (Display Arquitectónico) + Plus Jakarta Sans (Lectura limpia) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Syne:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Iconos Lucide -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Hoja de Estilos -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- HEADER & NAVEGACIÓN -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="#inicio" class="logo">
+                <span class="logo-sub">ESTUDIO</span>
+                <span class="logo-main">MOAC</span>
+            </a>
+
+            <nav class="nav" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+                    <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+                    <li><a href="#servicios" class="nav-link">Servicios</a></li>
+                    <li><a href="#proyectos" class="nav-link">Proyectos</a></li>
+                    <li><a href="#cotizacion" class="nav-link">Cotizar</a></li>
+                    <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                </ul>
+                <a href="#cotizacion" class="btn btn-silver nav-cta">Cuéntanos tu proyecto</a>
+            </nav>
+
+            <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="inicio">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1920&q=85"
+                alt="Arquitectura moderna contemporánea Estudio MOAC">
+            <div class="hero-overlay"></div>
+        </div>
+
+        <div class="container hero-content">
+            <div class="hero-badge reveal">
+                <i data-lucide="map-pin"></i>
+                <span>Puebla y zona metropolitana</span>
+            </div>
+
+            <h1 class="hero-title reveal">
+                Diseñamos y construimos <span class="text-silver-gradient">espacios a tu medida.</span>
+            </h1>
+
+            <p class="hero-subtitle reveal">
+                Arquitectura contemporánea, ejecución de obra y remodelación integral con precisión estructural y
+                acabados de alto nivel.
+            </p>
+
+            <div class="hero-actions reveal">
+                <a href="#cotizacion" class="btn btn-primary">
+                    <span>Iniciar Cotización</span>
+                    <i data-lucide="arrow-up-right"></i>
+                </a>
+                <a href="#proyectos" class="btn btn-outline">
+                    <span>Explorar Portafolio</span>
+                </a>
+            </div>
+
+            <div class="hero-pillars reveal">
+                <div class="pillar">
+                    <span class="pillar-num">01</span>
+                    <span class="pillar-name">Arquitectura</span>
+                </div>
+                <div class="pillar-divider"></div>
+                <div class="pillar">
+                    <span class="pillar-num">02</span>
+                    <span class="pillar-name">Construcción</span>
+                </div>
+                <div class="pillar-divider"></div>
+                <div class="pillar">
+                    <span class="pillar-num">03</span>
+                    <span class="pillar-name">Remodelación</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOBRE LA EMPRESA -->
+    <section class="about section" id="nosotros">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-visual reveal">
+                    <div class="about-img-main">
+                        <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=80"
+                            alt="Planos y diseño arquitectónico Estudio MOAC">
+                    </div>
+                    <div class="about-img-secondary">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=600&q=80"
+                            alt="Interiorismo y acabados de lujo">
+                    </div>
+                    <div class="about-card-float">
+                        <span class="float-tag">ESTUDIO MOAC</span>
+                        <p>Control total desde el trazo conceptual hasta la entrega llave en mano.</p>
+                    </div>
+                </div>
+
+                <div class="about-info reveal">
+                    <span class="section-eyebrow">SOBRE ESTUDIO MOAC</span>
+                    <h2 class="section-title">Rigor técnico y estética atemporal en cada metro cuadrado.</h2>
+                    <p class="about-text">
+                        En <strong>ESTUDIO MOAC</strong> transformamos ideas en obras sólidas, funcionales y visualmente
+                        memorables. Operamos en toda la ciudad de <strong>Puebla y su zona metropolitana</strong>,
+                        integrando el diseño arquitectónico con la dirección y ejecución de obra bajo un mismo estándar
+                        de excelencia.
+                    </p>
+                    <p class="about-text">
+                        Ya sea un proyecto residencial desde cero, una ampliación estructural o la renovación completa
+                        de interiores comerciales y habitacionales, nos adaptamos a las necesidades reales de cada
+                        cliente.
+                    </p>
+
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <div class="feature-icon"><i data-lucide="compass"></i></div>
+                            <div>
+                                <h4>Diseño Personalizado</h4>
+                                <p>Proyectos arquitectónicos desarrollados a la medida de tu terreno, estilo y
+                                    presupuesto.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon"><i data-lucide="hard-hat"></i></div>
+                            <div>
+                                <h4>Supervisión Especializada</h4>
+                                <p>Control estricto de obra, tiempos de entrega y calidad en materiales y acabados.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section class="services section bg-dark" id="servicios">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-eyebrow">NUESTRAS ESPECIALIDADES</span>
+                <h2 class="section-title text-white">Soluciones integrales de <span
+                        class="text-silver-gradient">arquitectura y obra</span></h2>
+                <p class="section-desc">Abarcamos cada fase del ciclo constructivo para garantizar coherencia entre el
+                    diseño y el resultado final.</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Servicio 1 -->
+                <article class="service-card reveal">
+                    <div class="service-top">
+                        <span class="service-index">01</span>
+                        <div class="service-icon"><i data-lucide="drafting-compass"></i></div>
+                    </div>
+                    <h3>Proyecto Arquitectónico</h3>
+                    <p>Conceptualización espacial, planos ejecutivos, renders fotorrealistas 3D, ingeniería estructural
+                        e instalaciones para visualizar y planificar tu obra con total exactitud.</p>
+                    <ul class="service-list">
+                        <li><i data-lucide="check"></i> Diseño residencial y comercial</li>
+                        <li><i data-lucide="check"></i> Planos ejecutivos y modelado 3D</li>
+                        <li><i data-lucide="check"></i> Optimización bioclimática y espacial</li>
+                    </ul>
+                </article>
+
+                <!-- Servicio 2 -->
+                <article class="service-card reveal">
+                    <div class="service-top">
+                        <span class="service-index">02</span>
+                        <div class="service-icon"><i data-lucide="building-2"></i></div>
+                    </div>
+                    <h3>Construcción y Obra Civil</h3>
+                    <p>Ejecución integral de obra nueva desde cimentación y estructura hasta acabados finales,
+                        garantizando seguridad estructural y transparencia presupuestal.</p>
+                    <ul class="service-list">
+                        <li><i data-lucide="check"></i> Obra negra, gris y acabados finos</li>
+                        <li><i data-lucide="check"></i> Administración y dirección de obra</li>
+                        <li><i data-lucide="check"></i> Proyectos llave en mano</li>
+                    </ul>
+                </article>
+
+                <!-- Servicio 3 -->
+                <article class="service-card reveal">
+                    <div class="service-top">
+                        <span class="service-index">03</span>
+                        <div class="service-icon"><i data-lucide="layers"></i></div>
+                    </div>
+                    <h3>Remodelación Integral</h3>
+                    <p>Renovación de fachadas, interiores, cocinas, baños, terrazas y locales comerciales. Modernizamos
+                        espacios existentes elevando su plusvalía y confort.</p>
+                    <ul class="service-list">
+                        <li><i data-lucide="check"></i> Transformación de interiores y fachadas</li>
+                        <li><i data-lucide="check"></i> Ampliaciones y redistribución</li>
+                        <li><i data-lucide="check"></i> Carpintería, iluminación y recubrimientos</li>
+                    </ul>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALERÍA DE PROYECTOS (CON FILTROS Y LIGHTBOX) -->
+    <section class="gallery section" id="proyectos">
+        <div class="container">
+            <div class="gallery-header reveal">
+                <div>
+                    <span class="section-eyebrow">PORTAFOLIO SELECTO</span>
+                    <h2 class="section-title">Obras y transformaciones</h2>
+                </div>
+
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">Todos</button>
+                    <button class="filter-btn" data-filter="arquitectura">Arquitectura</button>
+                    <button class="filter-btn" data-filter="construccion">Construcción</button>
+                    <button class="filter-btn" data-filter="remodelacion">Remodelación</button>
+                </div>
+            </div>
+
+            <div class="gallery-grid">
+                <!-- Item 1 -->
+                <div class="gallery-item reveal" data-category="arquitectura">
+                    <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=900&q=80"
+                        alt="Residencia Contemporánea Puebla">
+                    <div class="gallery-overlay">
+                        <span class="gallery-cat">Arquitectura</span>
+                        <h4>Residencia Lomas</h4>
+                        <p>Puebla, Pue.</p>
+                        <button class="gallery-zoom" aria-label="Ver imagen completa"><i
+                                data-lucide="maximize-2"></i></button>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="gallery-item reveal" data-category="remodelacion">
+                    <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"
+                        alt="Remodelación de Sala y Comedor">
+                    <div class="gallery-overlay">
+                        <span class="gallery-cat">Remodelación</span>
+                        <h4>Interiorismo Minimalista</h4>
+                        <p>Zona Metropolitana</p>
+                        <button class="gallery-zoom" aria-label="Ver imagen completa"><i
+                                data-lucide="maximize-2"></i></button>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="gallery-item reveal" data-category="construccion">
+                    <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=900&q=80"
+                        alt="Estructura de Concreto y Acero">
+                    <div class="gallery-overlay">
+                        <span class="gallery-cat">Construcción</span>
+                        <h4>Estructura & Obra Civil</h4>
+                        <p>San Andrés Cholula</p>
+                        <button class="gallery-zoom" aria-label="Ver imagen completa"><i
+                                data-lucide="maximize-2"></i></button>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="gallery-item reveal" data-category="remodelacion">
+                    <img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=900&q=80"
+                        alt="Remodelación de Baño y Acabados">
+                    <div class="gallery-overlay">
+                        <span class="gallery-cat">Remodelación</span>
+                        <h4>Suite & Acabados en Piedra</h4>
+                        <p>Puebla, Pue.</p>
+                        <button class="gallery-zoom" aria-label="Ver imagen completa"><i
+                                data-lucide="maximize-2"></i></button>
+                    </div>
+                </div>
+
+                <!-- Item 5 -->
+                <div class="gallery-item reveal" data-category="arquitectura">
+                    <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80"
+                        alt="Terraza y Alberca Residencial">
+                    <div class="gallery-overlay">
+                        <span class="gallery-cat">Arquitectura</span>
+                        <h4>Terraza & Área Social</h4>
+                        <p>Atlixco / Puebla</p>
+                        <button class="gallery-zoom" aria-label="Ver imagen completa"><i
+                                data-lucide="maximize-2"></i></button>
+                    </div>
+                </div>
+
+                <!-- Item 6 -->
+                <div class="gallery-item reveal" data-category="construccion">
+                    <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80"
+                        alt="Fachada Residencial Moderna">
+                    <div class="gallery-overlay">
+                        <span class="gallery-cat">Construcción</span>
+                        <h4>Casa Monolito</h4>
+                        <p>Cuautlancingo, Pue.</p>
+                        <button class="gallery-zoom" aria-label="Ver imagen completa"><i
+                                data-lucide="maximize-2"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COTIZADOR INTERACTIVO -->
+    <section class="quote section bg-silver-light" id="cotizacion">
+        <div class="container">
+            <div class="quote-wrapper reveal">
+                <div class="quote-info">
+                    <span class="section-eyebrow">COTIZACIÓN A TU MEDIDA</span>
+                    <h2 class="section-title">Cuéntanos sobre tu proyecto</h2>
+                    <p>Selecciona las características principales de tu obra o remodelación para generar una solicitud
+                        personalizada. Nuestro equipo en Puebla analizará tu caso para brindarte una propuesta clara.
+                    </p>
+
+                    <div class="quote-steps">
+                        <div class="q-step">
+                            <span class="q-num">1</span>
+                            <div>
+                                <h5>Define el alcance</h5>
+                                <p>Arquitectura, obra nueva o remodelación.</p>
+                            </div>
+                        </div>
+                        <div class="q-step">
+                            <span class="q-num">2</span>
+                            <div>
+                                <h5>Ubicación y superficie</h5>
+                                <p>Indícanos los m² aproximados y la zona en Puebla.</p>
+                            </div>
+                        </div>
+                        <div class="q-step">
+                            <span class="q-num">3</span>
+                            <div>
+                                <h5>Asesoría directa</h5>
+                                <p>Agendamos visita técnica o revisión de planos.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="quote-form" id="quote-form">
+                    <div class="form-group">
+                        <label>Tipo de servicio requerido *</label>
+                        <div class="service-selector">
+                            <label class="radio-card">
+                                <input type="radio" name="servicio" value="Arquitectura y Diseño" checked>
+                                <span><i data-lucide="compass"></i> Arquitectura</span>
+                            </label>
+                            <label class="radio-card">
+                                <input type="radio" name="servicio" value="Construcción Obra Nueva">
+                                <span><i data-lucide="building-2"></i> Construcción</span>
+                            </label>
+                            <label class="radio-card">
+                                <input type="radio" name="servicio" value="Remodelación">
+                                <span><i data-lucide="layers"></i> Remodelación</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="nombre">Nombre completo *</label>
+                            <input type="text" id="nombre" name="nombre" placeholder="Ej. Arq. Carlos Méndez" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="telefono">Teléfono / WhatsApp *</label>
+                            <input type="tel" id="telefono" name="telefono" placeholder="Ej. 222 000 0000" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="zona">Ubicación en Puebla / Zona Metropolitana *</label>
+                            <input type="text" id="zona" name="zona" placeholder="Ej. Angelópolis, Cholula, Zavaleta..."
+                                required>
+                        </div>
+                        <div class="form-group">
+                            <label for="metros">Superficie aproximada (m²)</label>
+                            <select id="metros" name="metros">
+                                <option value="Menos de 80 m²">Menos de 80 m²</option>
+                                <option value="80 m² a 180 m²" selected>80 m² a 180 m²</option>
+                                <option value="180 m² a 350 m²">180 m² a 350 m²</option>
+                                <option value="Más de 350 m²">Más de 350 m²</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="detalles">Cuéntanos sobre tu proyecto *</label>
+                        <textarea id="detalles" name="detalles" rows="4"
+                            placeholder="Describe brevemente lo que deseas construir o remodelar, si ya cuentas con terreno o planos, etc."
+                            required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <span>Enviar solicitud de cotización</span>
+                        <i data-lucide="send"></i>
+                    </button>
+
+                    <div class="form-feedback" id="form-feedback"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACTO & REDES SOCIALES -->
+    <section class="contact section bg-dark" id="contacto">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-details reveal">
+                    <span class="section-eyebrow">CONTÁCTANOS</span>
+                    <h2 class="section-title text-white">Hablemos de tu próximo espacio</h2>
+                    <p class="contact-lead">Estamos listos para escucharte y desarrollar una propuesta arquitectónica y
+                        constructiva acorde a tus objetivos.</p>
+
+                    <div class="contact-cards">
+                        <div class="c-card">
+                            <div class="c-icon"><i data-lucide="map-pin"></i></div>
+                            <div>
+                                <h4>Zona de Cobertura</h4>
+                                <p>Puebla y Zona Metropolitana, México</p>
+                            </div>
+                        </div>
+
+                        <div class="c-card">
+                            <div class="c-icon"><i data-lucide="clock"></i></div>
+                            <div>
+                                <h4>Horario de Atención</h4>
+                                <p>Lunes a Viernes: 9:00 AM – 6:30 PM<br>Sábados: Previa cita en obra o estudio</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- REDES SOCIALES OFICIALES -->
+                    <div class="social-block">
+                        <h4>Síguenos y envíanos mensaje directo</h4>
+                        <div class="social-links">
+                            <a href="https://www.instagram.com/estudiomoac" target="_blank" rel="noopener noreferrer"
+                                class="social-btn">
+                                <i data-lucide="instagram"></i>
+                                <div>
+                                    <span class="s-platform">Instagram</span>
+                                    <span class="s-handle">@estudiomoac</span>
+                                </div>
+                            </a>
+                            <a href="https://www.facebook.com/search/top?q=MOAC%20Arquitectos" target="_blank"
+                                rel="noopener noreferrer" class="social-btn">
+                                <i data-lucide="facebook"></i>
+                                <div>
+                                    <span class="s-platform">Facebook</span>
+                                    <span class="s-handle">MOAC Arquitectos</span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- MAPA ESTILIZADO DE PUEBLA -->
+                <div class="contact-map reveal">
+                    <iframe title="Ubicación Puebla y Zona Metropolitana - Estudio MOAC"
+                        src="https://www.openstreetmap.org/export/embed.html?bbox=-98.3300%2C18.9600%2C-98.1200%2C19.1200&layer=mapnik&marker=19.0414%2C-98.2063"
+                        loading="lazy">
+                    </iframe>
+                    <div class="map-tag">
+                        <i data-lucide="navigation"></i>
+                        <span>Cobertura en Puebla, Cholula, Cuautlancingo y Zona Metropolitana</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#inicio" class="logo">
+                        <span class="logo-sub">ESTUDIO</span>
+                        <span class="logo-main">MOAC</span>
+                    </a>
+                    <p>Empresa de construcción especializada en Arquitectura, Construcción y Remodelación. Diseñamos y
+                        construimos espacios a tu medida en Puebla y zona metropolitana.</p>
+                </div>
+
+                <div class="footer-links">
+                    <h5>Navegación</h5>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#nosotros">Sobre Nosotros</a></li>
+                        <li><a href="#servicios">Servicios</a></li>
+                        <li><a href="#proyectos">Portafolio</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h5>Especialidades</h5>
+                    <ul>
+                        <li><a href="#servicios">Diseño Arquitectónico</a></li>
+                        <li><a href="#servicios">Construcción Residencial</a></li>
+                        <li><a href="#servicios">Remodelación Integral</a></li>
+                        <li><a href="#cotizacion">Solicitar Cotización</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h5>Comunidad</h5>
+                    <ul>
+                        <li><a href="https://www.instagram.com/estudiomoac" target="_blank"
+                                rel="noopener noreferrer">Instagram (@estudiomoac)</a></li>
+                        <li><a href="https://www.facebook.com/search/top?q=MOAC%20Arquitectos" target="_blank"
+                                rel="noopener noreferrer">Facebook (MOAC Arquitectos)</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year"></span> ESTUDIO MOAC. Todos los derechos reservados.</p>
+                <p class="footer-loc">Puebla y Zona Metropolitana, México.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- LIGHTBOX MODAL PARA GALERÍA -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightbox-close" aria-label="Cerrar vista ampliada">
+            <i data-lucide="x"></i>
+        </button>
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightbox-img">
+            <div class="lightbox-caption">
+                <span id="lightbox-cat"></span>
+                <h4 id="lightbox-title"></h4>
+                <p id="lightbox-loc"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script Principal -->
+    <script src="script.js"></script>
+</body>
+
+</html>
